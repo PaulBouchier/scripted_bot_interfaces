@@ -16,3 +16,10 @@ float32 heading2compass_offset
 # based on source selection, filtering, etc
 float32 robot_x
 float32 robot_y
+# heading used for steering when heading_source is odom_fused: odom yaw + heading_offset
+float32 fused_heading
+# learned (map heading - odom yaw), valid once offset_valid is true
+float32 heading_offset
+bool    offset_valid
+# last angular.z sent on cmd_vel
+float32 commanded_angular
